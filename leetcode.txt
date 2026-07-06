@@ -1,0 +1,7 @@
+41-first missing positive
+268-missing number
+287-Find duplicate number
+448-find all numbers disappeared in an array
+493-Reverse pair
+645-Set mismatch
+442-find all duplicate in an array
